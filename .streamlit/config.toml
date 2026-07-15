@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#F59E0B" # Amber Gold
+backgroundColor = "#0F172A" # slate-900
+secondaryBackgroundColor = "#1E293B" # slate-800
+textColor = "#F8FAFC" # slate-50
+font = "sans serif"
